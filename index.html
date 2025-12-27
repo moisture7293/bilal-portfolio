@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bilal Hassen | Portfolio</title>
+    
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+ <!-- HEADER -->
+    <header id="header">
+        <div class="container">
+            <nav>
+                <div class="logo"><a href="#">MOIST.</a></div>
+                
+                <ul class="nav-links" id="nav-menu">
+                    <li><a href="#home" class="nav-item">Home</a></li>
+                    <li><a href="#about" class="nav-item">About</a></li>
+                    <li><a href="#projects" class="nav-item">Projects</a></li>
+                    <li><a href="#skills" class="nav-item">Skills</a></li>
+                    <li><a href="#contact" class="nav-item">Contact</a></li>
+                </ul>
+
+                <div class="nav-actions">
+                    <!-- Theme Toggle Button -->
+                    <button id="theme-toggle" aria-label="Toggle Theme">
+                        <i class="fas fa-moon"></i>
+                    </button>
+
+                    <div class="hamburger" id="hamburger">
+                        <span class="bar"></span>
+                        <span class="bar"></span>
+                        <span class="bar"></span>
+                    </div>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- HERO -->
+    <section id="home" class="hero">
+        <div class="container reveal">
+            <div class="profile-img">
+                <img src="photo_2025-12-27_08-46-22.jpg" alt="Bilal Hassen" onerror="this.src='https://via.placeholder.com/180'">
+            </div>
+            <h1>Bilal Hassen</h1>
+            <div class="role">IT Student & Network Enthusiast</div>
+            <p class="goal">Information Science student focused on networking, systems architecture & technical IT support.</p>
+        </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about">
+        <div class="container reveal">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-content">
+                <p>I am Bilal Haseen, an Information Science student interested in computer networking and network management. I have a strong foundation in information systems, data and knowledge management, and practical skills in LAN/WAN configuration, basic network security, troubleshooting, and IT support. I enjoy solving technical problems, learning through hands-on experience, and understanding how networks support effective information flow. My goal is to become a skilled IT and network professional, and I am eager to gain real-world experience through projects, internships, and professional networking.</p>
+                <div class="interests">
+                    <span class="interest-tag">Information Retrieval</span>
+                    <span class="interest-tag">Database Management</span>
+                    <span class="interest-tag">Network Security</span>
+                    <span class="interest-tag">IT Support</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects">
+        <div class="container reveal">
+            <h2 class="section-title">My Projects</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-info">
+                        <h3 class="project-title">Library Database</h3>
+                        <p class="project-desc">A comprehensive resource management system designed for academic libraries.</p>
+                    </div>
+                    <div class="project-tools">
+                        <span class="tool-tag">Node.js</span>
+                        <span class="tool-tag">MongoDB</span>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-info">
+                        <h3 class="project-title">Home Network</h3>
+                        <p class="project-desc">Implemented a secure LAN environment with custom VLANs and firewall rules.</p>
+                    </div>
+                    <div class="project-tools">
+                        <span class="tool-tag">Networking</span>
+                        <span class="tool-tag">Security</span>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-info">
+                        <h3 class="project-title">Network Monitoring</h3>
+                        <p class="project-desc">Real-time traffic analysis and packet inspection using Wireshark protocols.</p>
+                    </div>
+                    <div class="project-tools">
+                        <span class="tool-tag">Wireshark</span>
+                        <span class="tool-tag">Analysis</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SKILLS & EDUCATION -->
+    <section id="skills">
+        <div class="container reveal">
+            <div class="grid-two-col">
+                <div class="skills-column">
+                    <h2 class="section-title" style="text-align: left;">Skills</h2>
+                    <div class="skill-item"><i class="fas fa-check-circle"></i> HTML5 & CSS3 Development</div>
+                    <div class="skill-item"><i class="fas fa-check-circle"></i> LAN/WAN Configuration</div>
+                    <div class="skill-item"><i class="fas fa-check-circle"></i> MySQL Database Design</div>
+                    <div class="skill-item"><i class="fas fa-check-circle"></i> Technical Problem Solving</div>
+                </div>
+                <div class="edu-column">
+                    <h2 class="section-title" style="text-align: left;">Education</h2>
+                    <div class="education-item">
+                        <h3>BSc in Information Science</h3>
+                        <p><strong>Haramaya University</strong></p>
+                        <p style="margin-top: 10px;">Expected Graduation: 2027</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact">
+        <div class="container reveal">
+            <h2 class="section-title">Contact Me</h2>
+            <form class="contact-form">
+                <div class="form-group">
+                    <label>Name</label>
+                    <input type="text" placeholder="Your Name" required>
+                </div>
+                <div class="form-group">
+                    <label>Email</label>
+                    <input type="email" placeholder="email@example.com" required>
+                </div>
+                <div class="form-group">
+                    <label>Message</label>
+                    <textarea rows="5" placeholder="Your Message" required></textarea>
+                </div>
+                <button type="submit" class="btn-submit">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="container">
+            <div class="social-links">
+                <a href="mailto:Bilalhassen7293@gmail.com"><i class="fas fa-envelope"></i></a>
+                <a href="https://github.com/moisture7293" target="_blank"><i class="fab fa-github"></i></a>
+                <a href="https://www.linkedin.com/in/moisture-x-9a4957341" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+                <a href="https://t.me/Moisturex" target="_blank"><i class="fab fa-telegram-plane"></i></a>
+            </div>
+            <p>&copy; 2025 Bilal Hassen. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+</html>
